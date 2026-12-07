@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+reading-notes.md
+notes/
+books/
+*.epub
+*.pdf
+*.mobi
+*.azw3

@@ -1,0 +1,4 @@
+interface:
+  display_name: "七天深度阅读教练"
+  short_description: "按书类规划七天精读，结合原文和对话追问、校验理解并整理读书笔记"
+  default_prompt: "用 $deep-reading-coach 陪我读这本书，按书的类型和我的进度安排七天精读，先带我完成今天的任务。"
